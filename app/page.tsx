@@ -6,7 +6,7 @@ const projects = [
     name: "Personal website",
     description:
       "This site. Built with Next.js, Tailwind, and MDX — using Claude Code as a way to get back into coding.",
-    url: "https://github.com/jpneg",
+    url: "https://github.com/jpneg/personal-site",
     tags: ["Next.js", "TypeScript", "MDX"],
   },
 ];
